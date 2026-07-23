@@ -1,0 +1,272 @@
+<html>
+
+<head>
+
+<title>E-Bank</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}   
+
+body{
+    background: #f4f6f9;
+}
+
+.navbar{
+
+    background: #1e3c72;
+
+    color: white;
+
+    padding: 20px 50px;
+
+    display: flex;
+
+    justify-content:space-between;
+
+    align-items: center;
+}
+
+.logo{
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration: none;
+
+    margin-left: 20px;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover{ 
+
+    background: white;
+
+    color: #1e3c72;
+}
+
+.hero{
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        123deg,
+        #1e3c72,
+        #2a5298
+    );
+
+    color: white;
+}
+
+.hero h1{
+
+    font-size: 50px;
+
+    margin-bottom: 20px;
+}
+
+.hero p{
+
+    font-size: 20px;
+
+    margin-bottom: 30px;
+}
+
+.hero-btn{
+
+    background: white;
+
+    color: #1e3c72;
+
+    text-decoration: none;
+
+    padding: 15px 30px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+.offers{
+
+    width: 90%;
+
+    margin: auto;
+
+    padding: 50px 0;
+}
+
+.offers h2{
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #1e3c72;
+}
+
+.offer-grid{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px,1fr));
+
+    gap: 20px;
+}
+
+.offer-card{
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 
+    0 5px 15px rgba(0,0,0,0,0.1);
+}
+
+.offer-card img{
+
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.offer-content{
+
+    padding: 20px;
+}
+
+.offer-content h3{
+
+    color: #1e3c72;
+}
+
+.offer-content p{
+
+    margin-top: 10px;
+
+    color: #555;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class = "navbar">
+    <div class = "logo">
+        🏦 E-Bank
+    </div>
+
+    <div class = "nav-links">
+
+        <a href = "/login-page">
+            Login
+        </a>
+
+        <a href = "/register">
+            Register
+        </a>
+
+    </div>
+</div>
+
+<div class="hero">
+
+    <h1>
+        Banking Made Simple
+    </h1>
+
+    <p>
+        Secure, fast and reliable online banking.
+    </p>
+
+    <a 
+        href="/register"
+        class="hero-btn"
+    >
+        Open an Account
+    </a>
+
+</div>
+
+<div class = "offers">
+    <h2>
+        Featured Offers
+    </h2>
+
+    <div class = "offer-grid">
+        
+        <div class = "offer-card">
+
+            <img src = "https://picsum.photos/400/250?random=1">
+            
+            <div class = "offer-content">
+                <h3> 
+                    💳 Credit Card Rewards
+                </h3>
+
+                <p>
+                    Earn cashback on every purchase.
+                </p>
+        
+        </div>
+    </div>
+    <div class = "offer-card">
+        <img src="https://picsum.photos/400/250?random=2">
+
+        <div class="offer-content">
+
+            <h3>
+                🏡 Home Loan
+            </h3>
+
+            <p>
+                Get low interest rates for your dream home.
+            </p>
+
+        </div>
+    </div>
+
+    <div class="offer-card">
+
+        <img src="https://picsum.photos/400/250?random=3">
+
+        <div class="offer-content">
+
+            <h3>
+                🚗 Auto Financing
+            </h3>
+
+            <p>
+                Drive your dream car today.
+            </p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

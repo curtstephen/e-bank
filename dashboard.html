@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>E-Bank Dashboard</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6f9;
+}
+
+.navbar{
+
+    background:#1e3c72;
+
+    color:white;
+
+    padding:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logout-btn{
+
+    text-decoration:none;
+
+    background:#ff5252;
+
+    color:white;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+}
+
+.container{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:auto;
+    margin-top:30px;
+}
+
+.balance-card{
+
+    background:linear-gradient(
+        135deg,
+        #1e3c72,
+        #2a5298
+    );
+
+    color:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.2);
+
+    margin-bottom:25px;
+}
+
+.balance-card h1{
+    margin:0;
+}
+
+.balance{
+
+    font-size:40px;
+
+    font-weight:bold;
+
+    margin-top:10px;
+}
+
+.actions{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:20px;
+}
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2{
+
+    margin-top:0;
+
+    color:#1e3c72;
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    box-sizing:border-box;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+}
+
+.deposit-btn{
+    background:#4CAF50;
+}
+
+.withdraw-btn{
+    background:#ff9800;
+}
+
+.footer{
+
+    text-align:center;
+
+    color:gray;
+
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <h2>🏦 E-Bank</h2>
+
+    <a
+        href="/logout"
+        class="logout-btn"
+    >
+        Logout
+    </a>
+
+</div>
+
+<div class="container">
+
+    <div class="balance-card">
+
+        <h1>
+            Welcome, {{ username }}
+        </h1>
+
+        <p>Current Balance</p>
+
+        <div class="balance">
+            ₱{{ balance }}
+        </div>
+
+    </div>
+
+    <div class="actions">
+
+        <div class="card">
+
+            <h2>💰 Deposit</h2>
+
+            <form
+                action="/deposit"
+                method="POST"
+            >
+
+                <input
+                    type="number"
+                    name="amount"
+                    min="1"
+                    placeholder="Enter amount"
+                    required
+                >
+
+                <button
+                    class="deposit-btn"
+                    type="submit"
+                >
+                    Deposit Money
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="card">
+
+            <h2>💸 Withdraw</h2>
+
+            <form
+                action="/withdraw"
+                method="POST"
+            >
+
+                <input
+                    type="number"
+                    name="amount"
+                    min="1"
+                    placeholder="Enter amount"
+                    required
+                >
+
+                <button
+                    class="withdraw-btn"
+                    type="submit"
+                >
+                    Withdraw Money
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <p>
+            Secure Banking Dashboard
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

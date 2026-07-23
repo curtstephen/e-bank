@@ -1,0 +1,131 @@
+<html>
+<head>
+
+    <title>Create Account</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: 'Segeou UI', sans-serif;
+
+            background: linear-gradient(
+                123deg,
+                #1e3c72,
+                #2a5298
+            );
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100vh;
+        }
+
+        .card{ 
+
+            background:white; 
+
+            padding:40px;
+
+            width:350px;
+
+            border-radius:20px;
+            
+            box-shadow:
+            0 10px 30px rgba(0,0,0,0.2);
+
+            text-align: center;
+        }
+
+        h1{
+            color:#1e3c72
+        }
+
+        input{
+
+            width: 100%;
+
+            padding: 12px;
+
+            margin-bottom: 15px;
+
+            border: 1px solid #ddd;
+
+            border-radius: 10px;
+
+            box-sizing: border-box;
+        }
+
+        button{
+
+            width: 100%;
+
+            padding: 12px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: #2a5298;
+
+            color: white;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #1e3c72;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>
+            Create Account
+        </h1>
+        <form 
+            action="/register"
+            method="POST"
+        >
+            
+            <input
+            type="text"
+            name="username"
+            placeholder="Choose Username"
+            required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Choose Password"
+                required
+            >
+
+            <button type="submit">
+                Register
+            </button>
+        </form>
+        
+        <br>
+
+        <a href="/login-page">
+            Already have an account?
+        </a>
+
+    </div>
+
+</body>
+
+</html>
